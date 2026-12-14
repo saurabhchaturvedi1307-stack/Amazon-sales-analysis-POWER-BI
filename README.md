@@ -11,14 +11,11 @@ The project includes data cleaning, transformation, data modeling, and DAX-based
 - Microsoft Power BI
 - DAX
 - Power Query
-- SQL
 - Advanced Excel
 - Data Modeling
 
 ## 📈 Key KPIs
 
-- YTD Sales
-- QTD Sales
 - Products Sold
 - Cancelled Orders
 - Monthly Sales Analysis
@@ -62,4 +59,4 @@ The project includes data cleaning, transformation, data modeling, and DAX-based
 
 Data Analyst
 
-**Skills:** SQL | Python | Power BI | Tableau | Advanced Excel
+**Skills:** Python | Power BI | Tableau | Advanced Excel
